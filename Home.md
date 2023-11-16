@@ -1,0 +1,6 @@
+Welcome to the PigeonHole wiki!
+Pigeon Hole is an app that allows you to exchange links with your friends so that all the content that's at the moment coming your way across the plethora of apps can be centralised in one place. Imagine consuming content that was curated for you by actual people who know you rather than doom-scrolling your Facebook feed whenever you feel like procrastinating :) ? The app makes the whole process easier thanks to AI which provides a summary of the content that someone shared with you and tells you how long it would take to read/watch/listen to the piece of content in question. 
+This project started during our time at the Le Wagon bootcamp and we decided to continue building it to eventually launch the app. 
+Currently, we're ironing out the little front end and filtering bugs that we still have, figuring out how to create summaries for podcasts and improving the chat functionality. 
+The app is built with Ruby on Rails. It uses Devise for authentication, Stimulus for DOM manipulation (filtering, chats, user search), Redis for caching, and OpenAI for summaries.
+If you're interested in the project, shoot us an email at yustiniya.i.khokhlova@gmail.com.
